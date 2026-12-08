@@ -186,26 +186,19 @@
       }
     }
 
-    .price-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 4px;
+    .price {
+      font-size: clamp(1rem, 2.3vw, 1.15rem);
+      font-weight: 800;
+      color: var(--gold-bright);
+      line-height: 1.2;
+      margin-bottom: 3px;
     }
 
     .title {
       font-size: clamp(0.92rem, 2.2vw, 1.06rem);
       font-weight: 800;
       color: var(--ink);
-    }
-
-    .price {
-      font-size: clamp(0.96rem, 2.2vw, 1.1rem);
-      font-weight: 800;
-      color: var(--gold-bright);
-      white-space: nowrap;
+      margin-bottom: 4px;
     }
 
     .specs {
@@ -660,7 +653,7 @@
     </header>
 
     <main class="grid" id="catalog">
-      <!-- 1. Installation Basic R350 -->
+      <!-- 1. Installation Basic R350 -> IMG_4840.jpg -->
       <article
         class="card"
         data-id="installation-basic"
@@ -669,19 +662,17 @@
       >
         <div class="media">
           <span class="tag">Hair</span>
-          <img src="IMG_4841.jpg" alt="Installation Basic" loading="lazy" />
+          <img src="IMG_4840.jpg" alt="Installation Basic" loading="lazy" />
         </div>
         <div class="body">
-          <div class="price-row">
-            <h2 class="title">Installation Basic</h2>
-            <span class="price">R350</span>
-          </div>
+          <div class="price">R350</div>
+          <h2 class="title">Installation Basic</h2>
           <p class="specs">Clean foundational hair installation</p>
 
           <div class="option-block">
             <div class="option-label">
               <span>Finish</span>
-              <strong class="selected-option-text">Standard</strong>
+              <strong class="selected-option-text">Standard (R350)</strong>
             </div>
             <div class="pills">
               <button type="button" class="pill-btn selected" data-option="Standard" data-price="350">Standard (R350)</button>
@@ -693,7 +684,7 @@
         </div>
       </article>
 
-      <!-- 2. Frontal Ponytail R450 -->
+      <!-- 2. Frontal Ponytail R450 -> IMG_4841.jpg -->
       <article
         class="card"
         data-id="frontal-ponytail"
@@ -705,16 +696,14 @@
           <img src="IMG_4841.jpg" alt="Frontal Ponytail" loading="lazy" />
         </div>
         <div class="body">
-          <div class="price-row">
-            <h2 class="title">Frontal Ponytail</h2>
-            <span class="price">R450</span>
-          </div>
+          <div class="price">R450</div>
+          <h2 class="title">Frontal Ponytail</h2>
           <p class="specs">Sleek frontal ponytail styling</p>
 
           <div class="option-block">
             <div class="option-label">
               <span>Style</span>
-              <strong class="selected-option-text">Standard</strong>
+              <strong class="selected-option-text">Standard (R450)</strong>
             </div>
             <div class="pills">
               <button type="button" class="pill-btn selected" data-option="Standard" data-price="450">Standard (R450)</button>
@@ -738,16 +727,14 @@
           <img src="IMG_4842.jpg" alt="Fishbone Braids" loading="lazy" />
         </div>
         <div class="body">
-          <div class="price-row">
-            <h2 class="title">Fishbone Braids</h2>
-            <span class="price">R350</span>
-          </div>
+          <div class="price">R350</div>
+          <h2 class="title">Fishbone Braids</h2>
           <p class="specs">Fibre included &bull; neat braided pattern</p>
 
           <div class="option-block">
             <div class="option-label">
               <span>Package</span>
-              <strong class="selected-option-text">Fibre Included</strong>
+              <strong class="selected-option-text">Fibre Included (R350)</strong>
             </div>
             <div class="pills">
               <button type="button" class="pill-btn selected" data-option="Fibre Included" data-price="350">Fibre Included (R350)</button>
@@ -771,10 +758,8 @@
           <img src="IMG_4843.jpg" alt="Ocean Curls" loading="lazy" />
         </div>
         <div class="body">
-          <div class="price-row">
-            <h2 class="title">Ocean Curls</h2>
-            <span class="price">R600</span>
-          </div>
+          <div class="price">R600</div>
+          <h2 class="title">Ocean Curls</h2>
           <p class="specs">R600 standard &bull; R650 extra volume as shown</p>
 
           <div class="option-block">
